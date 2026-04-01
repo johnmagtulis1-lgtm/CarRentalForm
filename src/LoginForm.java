@@ -18,12 +18,12 @@ public class LoginForm extends JFrame {
         setLocationRelativeTo(null);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
 
-        // 🔥 RESIZE IMAGE HERE
+
         ImageIcon icon = (ImageIcon) imageLabel.getIcon();
         Image img = icon.getImage().getScaledInstance(150, 150, Image.SCALE_SMOOTH);
         imageLabel.setIcon(new ImageIcon(img));
 
-        // LOGIN BUTTON ACTION
+
         loginButton.addActionListener(parametere  -> login());
     }
 
@@ -45,6 +45,7 @@ public class LoginForm extends JFrame {
     }
 
     public static void main(String[] args) {
+
         new LoginForm().setVisible(true);
     }
 }
